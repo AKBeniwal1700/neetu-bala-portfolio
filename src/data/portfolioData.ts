@@ -123,7 +123,7 @@ export const portfolioData: PortfolioData = {
   },
   resume: {
     available: false,
-    path: '/resume.pdf',
+    path: `${import.meta.env.BASE_URL}resume.pdf`,
     downloadFilename: 'Neetu-Bala-Resume.pdf',
   },
   about: {
